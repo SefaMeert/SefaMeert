@@ -1,9 +1,10 @@
+
 <h1 align="center">
   Hi there, I'm Sefa Mert
   <br>
   <sub>Free-Stack Developer</sub>
   <br>
-  <sub><i>Building software with zero budget and unlimited curiosity.</i></sub>
+  <sub><sub><i>Building software with zero budget and unlimited curiosity.</i></sub></sub>
 </h1>
 
 <p align="center">
