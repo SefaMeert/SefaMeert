@@ -6,6 +6,8 @@
   <i>Building software with zero budget and unlimited curiosity.</i>
 </p>
 
+---
+
 <p align="center">
   <a href="https://t.me/sefameert"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
