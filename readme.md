@@ -1,6 +1,8 @@
-<h1 align="center">Hi there, I'm Sefa Mert</h1>
+<h3 align="center">Hi there, I'm Sefa Mert</h3>
 
-<h3 align="center">Free-Stack Developer</h3>
+<p align="center">
+  <b>Free-Stack Developer</b>
+</p>
 
 <p align="center">
   <i>Building software with zero budget and unlimited curiosity.</i>
