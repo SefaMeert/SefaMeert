@@ -1,12 +1,10 @@
-<h3 align="center">Hi there, I'm Sefa Mert</h3>
-
-<p align="center">
-  <b>Free-Stack Developer</b>
-</p>
-
-<p align="center">
-  <i>Building software with zero budget and unlimited curiosity.</i>
-</p>
+<h1 align="center">
+  Hi there, I'm Sefa Mert
+  <br>
+  <sub>Free-Stack Developer</sub>
+  <br>
+  <sub><i>Building software with zero budget and unlimited curiosity.</i></sub>
+</h1>
 
 ---
 
