@@ -5,6 +5,8 @@
   <sub>Free-Stack Developer</sub>
   <br>
   <sub><sub><i>Building software with zero budget and unlimited curiosity.</i></sub></sub>
+  <br>
+  &nbsp;
 </h1>
 
 <p align="center">
